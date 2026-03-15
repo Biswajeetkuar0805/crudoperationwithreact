@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": "61c5",
+      "username": "sundari",
+      "age": "21",
+      "email": "sundari@gmail.com",
+      "password": "12345",
+      "dob": "2026-03-26",
+      "city": "Hyderabad",
+      "gender": "Female"
+    },
+    {
+      "id": "401a",
+      "username": "a",
+      "age": "34",
+      "email": "bisu1235@gmail.com",
+      "password": "789",
+      "dob": "2026-03-03",
+      "city": "Hyderabad",
+      "gender": "Male"
+    },
+    {
+      "id": "4759",
+      "username": "book",
+      "age": "18",
+      "email": "book@gamil.com",
+      "password": "123",
+      "dob": "2026-03-10",
+      "city": "Delhi",
+      "gender": "Male"
+    },
+    {
+      "id": "d03c",
+      "username": "raj kumar",
+      "age": "23",
+      "email": "raj@gmail.com",
+      "password": "123",
+      "dob": "2026-03-06",
+      "city": "Mumbai",
+      "gender": "Male"
+    }
+  ],
+  "notes": [
+    {
+      "id": "1b55",
+      "title": "BJBSJBSJBSBJSB",
+      "description": "bjjsbsjbjs",
+      "tags": "#headache",
+      "userid": "d03c"
+    },
+    {
+      "id": "2ac9",
+      "title": "bajbdddddddddd",
+      "description": "badnnnnnnnn",
+      "tags": "#headache",
+      "userid": "d03c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
